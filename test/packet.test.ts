@@ -1,3 +1,4 @@
+/* eslint-disable @stylistic/list-style */
 import {assert, describe, test} from 'vitest';
 import {DataViewReader} from '../src/reader.ts';
 import {Packet} from '../src/packet.ts';

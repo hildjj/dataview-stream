@@ -49,7 +49,9 @@ export class DataViewWritableStream extends WritableStream<Uint8Array> {
   #td = TDF;
   #buf = new Uint8Array(8);
   #dv = new DataView(
-    this.#buf.buffer, this.#buf.byteOffset, this.#buf.byteLength
+    this.#buf.buffer,
+    this.#buf.byteOffset,
+    this.#buf.byteLength
   );
 
   public constructor(
@@ -304,8 +306,10 @@ export class DataViewWritableStream extends WritableStream<Uint8Array> {
         for (const k in description) {
           const v = description[k];
           const s = BYTELEN[v.read.slice(-1)];
-          assert((typeof s === 'number') && (v.read !== 'utf8'),
-            'Invalid read method for implicit size');
+          assert(
+            (typeof s === 'number') && (v.read !== 'utf8'),
+            'Invalid read method for implicit size'
+          );
           length += s;
         }
         description[SIZE] = length;

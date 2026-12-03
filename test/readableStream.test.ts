@@ -1,3 +1,4 @@
+/* eslint-disable @stylistic/list-style */
 import {CUSTOM_INSPECT, type InspectOptions} from '../src/inspect.ts';
 import {assert, expect, test} from 'vitest';
 import {DataViewReadableStream} from '../src/readableStream.ts';

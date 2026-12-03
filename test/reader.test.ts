@@ -1,3 +1,4 @@
+/* eslint-disable @stylistic/list-style */
 import {CUSTOM_INSPECT, type InspectOptions} from '../src/inspect.ts';
 import {DataViewReader, type Temp} from '../src/reader.ts';
 import {ExtraBytesError, TruncationError} from '../src/errors.ts';

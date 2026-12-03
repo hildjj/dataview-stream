@@ -59,11 +59,11 @@ export type Reader<W> = NumberReader<W> | BigIntReader<W> |
 export type ReaderType<T> =
   T extends {convert(n: any): infer W} ? W :
     T extends ConstantReader<infer X> ? X :
-      T extends NumberReader<any> ? number :
-        T extends BigIntReader<any> ? bigint :
-          T extends StringReader<any> ? string :
-            T extends BytesReader<any> ? Uint8Array :
-              never;
+    T extends NumberReader<any> ? number :
+    T extends BigIntReader<any> ? bigint :
+    T extends StringReader<any> ? string :
+    T extends BytesReader<any> ? Uint8Array :
+    never;
 
 export interface Temp {
   [K: string]: unknown;

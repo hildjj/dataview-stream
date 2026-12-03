@@ -239,7 +239,8 @@ export class Packet<T extends object, U = object> {
     name: V, opts: HasTemp<Uint8Array, U[V]>
   ): this;
   public unused(
-    name: keyof T | keyof U, opts: ReadOpts<Uint8Array, any> = {}
+    name: keyof T | keyof U,
+    opts: ReadOpts<Uint8Array, any> = {}
   ): this {
     return this.#store(name, this.#r.unused(), opts);
   }
@@ -262,7 +263,9 @@ export class Packet<T extends object, U = object> {
     name: V, len: number, opts: HasTemp<Uint8Array, U[V]>
   ): this;
   public bytes(
-    name: keyof T | keyof U, len: number, opts: ReadOpts<Uint8Array, any> = {}
+    name: keyof T | keyof U,
+    len: number,
+    opts: ReadOpts<Uint8Array, any> = {}
   ): this {
     return this.#store(name, this.#r.bytes(len), opts);
   }
@@ -285,7 +288,9 @@ export class Packet<T extends object, U = object> {
     name: V, len: number, opts: HasTemp<string, U[V]>
   ): this;
   public ascii(
-    name: keyof T | keyof U, len: number, opts: ReadOpts<string, any> = {}
+    name: keyof T | keyof U,
+    len: number,
+    opts: ReadOpts<string, any> = {}
   ): this {
     return this.#store(name, this.#r.ascii(len), opts);
   }
@@ -308,7 +313,9 @@ export class Packet<T extends object, U = object> {
     name: V, len: number, opts: HasTemp<string, U[V]>
   ): this;
   public utf8(
-    name: keyof T | keyof U, len: number, opts: ReadOpts<string, any> = {}
+    name: keyof T | keyof U,
+    len: number,
+    opts: ReadOpts<string, any> = {}
   ): this {
     return this.#store(name, this.#r.utf8(len), opts);
   }
@@ -529,14 +536,14 @@ export class Packet<T extends object, U = object> {
     name: V,
     keepGoing: (iteration: number, r: DataViewReader) => boolean,
     read: (iteration: number, r: DataViewReader) =>
-    T[V] extends (Iterable<infer E> | undefined) ? E : never,
+      T[V] extends (Iterable<infer E> | undefined) ? E : never,
     opts?: EasyReadOpts
   ): this;
   public while<V extends keyof U, W extends FieldType>(
     name: V,
     keepGoing: (iteration: number, r: DataViewReader) => boolean,
     read: (iteration: number, r: DataViewReader) =>
-    U[V] extends (Iterable<infer E> | undefined) ? E : never,
+      U[V] extends (Iterable<infer E> | undefined) ? E : never,
     opts: HasTemp<W[], U[V]>
   ): this;
   public while<W extends FieldType>(
