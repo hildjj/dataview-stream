@@ -2,13 +2,13 @@
   "name": "dataview-stream",
   "version": "2.0.6",
   "decription": "",
-  "main": "lib/index.mjs",
+  "main": "lib/index.js",
   "exports": {
-    ".": "./lib/index.mjs",
-    "./reader": "./lib/reader.mjs",
-    "./readableStream": "./lib/readableStream.mjs",
-    "./writableStream": "./lib/writableStream.mjs",
-    "./packet": "./lib/packet.mjs"
+    ".": "./lib/index.js",
+    "./reader": "./lib/reader.js",
+    "./readableStream": "./lib/readableStream.js",
+    "./writableStream": "./lib/writableStream.js",
+    "./packet": "./lib/packet.js"
   },
   "files": [
     "lib/*"
