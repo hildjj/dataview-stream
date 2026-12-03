@@ -39,21 +39,22 @@
     "@cto.af/utils": "2.0.1"
   },
   "devDependencies": {
-    "@cto.af/eslint-config": "^7.0.3",
-    "@eslint/markdown": "^8.0.3",
-    "@types/node": "^26.6.5",
+    "@cto.af/eslint-config": "^7.0.6",
+    "@cto.af/ncurc": "^0.0.3",
+    "@eslint/markdown": "^9.0.0",
+    "@types/node": "^26.6.11",
     "@typescript/native": "npm:typescript@^7.0.2",
-    "@vitest/browser-playwright": "^5.0.5",
-    "@vitest/coverage-istanbul": "^5.0.5",
-    "eslint": "^10.13.0",
-    "eslint-plugin-jsdoc": "^65.3.12",
-    "playwright": "^1.64.1",
+    "@vitest/browser-playwright": "^5.1.2",
+    "@vitest/coverage-istanbul": "^5.1.2",
+    "eslint": "^10.15.0",
+    "eslint-plugin-jsdoc": "^65.5.6",
+    "playwright": "^1.65.1",
     "typedoc": "^0.28.20",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "typescript-eslint": "^8.71.2",
-    "vitest": "^5.0.5"
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2"
   },
-  "packageManager": "pnpm@12.14.0",
+  "packageManager": "pnpm@12.24.0",
   "engines": {
     "node": ">=22"
   }

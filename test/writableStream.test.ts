@@ -1,3 +1,4 @@
+/* eslint-disable @stylistic/list-style */
 import {assert, describe, expect, test} from 'vitest';
 import {DataViewWritableStream} from '../src/writableStream.ts';
 import {TruncationError} from '../src/errors.ts';
